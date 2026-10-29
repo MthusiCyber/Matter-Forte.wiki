@@ -17,3 +17,53 @@ The page should explain validation problems clearly and provide feedback while a
 6. Existing account access: As an existing user, I want a Login link so that I can sign in without creating another account.
 
 ****Acceptance criteria****
+1. Page content
+   - The Matter Forte logo and “Create Your Account” heading are displayed.
+   - The role area is displayed.
+   - Full name, email, password, and password confirmation fields are displayed.
+   - Create Account, Login, Terms of Service, and Privacy Policy controls are available.
+2. Role handling
+   - The role area clearly identifies the account type being requested.
+   - If registration uses a fixed role, it is displayed as non-editable information.
+   - If role selection is supported, only roles permitted by the agreed registration rules are offered.
+   - The backend validates the requested role.
+   - Changing a value on the device cannot grant unauthorised administrative access.
+3. Full name and email
+   - Full name and email are required.
+   - A name containing only spaces is rejected.
+   - The full-name field supports spaces and common name characters, including hyphens and apostrophes.
+   - Leading and trailing spaces are removed from name and email values.
+   - Email format is validated before submission.
+4. Password and confirmation
+   - Both password fields are required and masked.
+   - The password must satisfy the application’s agreed password policy.
+   - Password requirements are communicated to the user.
+   - Password confirmation must exactly match the password.
+   - A mismatch displays a clear message and prevents submission.
+   - Password values are not trimmed, changed, or included in logs.
+5. Successful registration
+   - Submitting valid information creates one account with the authorised role.
+   - Successful account creation is clearly communicated.
+   - The user is directed to the agreed next step, such as email verification, Login, or the main application page.
+   - The chosen destination is defined before implementation is completed.
+6. Registration failures
+   - A duplicate email does not create an additional account.
+   - An existing-account response provides an appropriate next step under the application’s account-disclosure policy.
+   - Network and service failures display an understandable message.
+   - Failed requests preserve non-sensitive information, such as full name and email, so users can retry.
+7. Loading behaviour
+   - A loading state appears during account creation.
+   - Additional submissions are prevented while the request is processing.
+   - Loading ends when the request succeeds or fails.
+8. Navigation and legal links
+   - Selecting Login opens the Login page.
+   - Terms of Service opens the correct terms content.
+   - Privacy Policy opens the correct privacy content.
+   - Reviewing legal information does not unnecessarily discard entered form details.
+9. Accessibility and mobile use
+   - All fields and controls have accessible labels.
+   - Validation messages identify the relevant fields.
+   - The form supports scrolling when needed.
+   - The keyboard does not prevent access to the remaining fields or Create Account button.
+
+Priority level: P1 — High
