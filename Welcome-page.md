@@ -27,4 +27,4 @@ The layout should follow the supplied design, with the logo above the orange cur
    - The Continue button has an accessible name and a touch area that is easy to select.
    - The layout remains usable with supported larger text settings.
 
-Priority level: P2 — Mediu
+Priority level: P2 — Medium
